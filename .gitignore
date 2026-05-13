@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data outputs (keep source data, ignore generated)
+bioage_predictions.csv
+*.pkl
+*.joblib
+
+# Power BI
+# (keep bio.pbix in repo — comment out if file is large)
+# bio.pbix
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
