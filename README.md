@@ -122,6 +122,6 @@ BiologicalAge-vs-RealAge-Prediction-Dashboard/
 
 ## 📬 Contact
 
-**Ish**  
-📧 your-email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/your-profile)
+**Ishaan Mankotia**  
+📧 ishaan.mankotia789@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/ishaanmankotia/)
